@@ -83,7 +83,9 @@ export default function Contact() {
 
             <h4 className="text-center mb-2 text-lg font-Ovo">Connect with me</h4>
             <h2 className="text-center text-5xl font-Ovo">Get in touch</h2>
-            <p className="text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo">I&apos;d love to hear from you! If you have any questions, comments or feedback, please use the form below.</p>
+            <p className="text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo">I believe in my work enough to back it up completely. I will design and build your foundational setup first. If it doesnt get does visitors inquiring, I will genuinely work till you get those inquiries rolling in.
+
+I don't succeed unless your business grows. Period.</p>
 
             <form onSubmit={onSubmit} className="max-w-2xl mx-auto">
 
