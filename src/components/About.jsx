@@ -29,8 +29,8 @@ export default function About() {
     ];
     return (
         <div id="about" className="w-full px-[12%] py-10 scroll-mt-20">
-            <h4 className="text-center mb-2 text-lg font-Ovo">Introduction</h4>
-            <h2 className="text-center text-5xl font-Ovo">About me</h2>
+            <h4 className="text-center mb-2 text-lg font-Ovo">Hello!!</h4>
+            <h2 className="text-center text-5xl font-Ovo">Let me ask you something simple</h2>
 
             <div className="flex w-full flex-col lg:flex-row items-center gap-20 my-20">
                 <div className="max-w-max mx-auto relative">
@@ -42,7 +42,12 @@ export default function About() {
                     </div>
                 </div>
                 <div className="flex-1">
-                    <p className="mb-10 max-w-2xl font-Ovo">I am an experienced Frontend Developer with over 2 years of professional expertise in the field. Throughout my career, I have had the privilege of collaborating with prestigious organizations, contributing to their success and growth.</p>
+                    <p className="mb-10 max-w-2xl font-Ovo">You are an elite trainer. So why does your digital storefront look amateur?
+You spend hours curating content, writing programs, and chasing leads in the DMs. But when a hot prospect asks, "How do I sign up?" you send them to a messy Google Form or a generic link-in-bio template.
+
+Every time you do that, your perceived value drops. You lose premium clients because you lack a premium digital home.
+
+You don't need a "pretty portfolio" website. You need a frictionless client-acquisition machine.</p>
 
                     <ul className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl">
                         {data.map((data) => (
