@@ -7,7 +7,8 @@ export default function Header() {
                 <img src="./assets/hand-icon.png" alt="" className="w-6 mb-1" />
             </h3>
             <h1 className="text-3xl sm:text-6xl lg:text-[66px] font-Ovo">frontend web developer.</h1>
-            <p className="max-w-2xl mx-auto font-Ovo">I design clean, high converting websites that help small businesses grow. Simple, fast and designed to turn visitors into customers.</p>
+            <p className="max-w-2xl mx-auto font-Ovo">I will build you a client-converting custom, no template built for your brand in 7 days. If you don't get your first website inquiry within 30 days, i'll work for free until you do.
+Stop losing clients to broken Linktree links and Instagram DMs.</p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
                 <a href="#contact"
